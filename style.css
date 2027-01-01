@@ -93,3 +93,7 @@ dialog{border:0;padding:0;color:var(--encre);background:var(--creme);max-width:n
 .panier{width:min(460px,100vw);height:100dvh;margin-left:auto;padding:30px 24px;overflow-y:auto}.panier h2{font-size:44px;margin-bottom:20px}.ligne{display:grid;grid-template-columns:76px 1fr 48px;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(51,25,15,.2)}.ligne img{width:76px;height:104px;object-fit:cover;border-radius:22px 4px 22px 4px}.ligne b{font:italic 600 20px/1.2 PF,serif;display:block}.ligne button{width:48px;height:48px;font-size:26px}.panier .btn{width:100%;margin:24px 0 12px}
 .vol{position:fixed;left:0;top:0;width:64px;height:44px;color:var(--or);z-index:2147483647;pointer-events:none;border:0;background:none;padding:0;overflow:visible;inset:auto;margin:0}.vol svg{width:100%;height:100%;overflow:visible}.vol path{transform-box:view-box;transform-origin:50px 34px;animation:bat .16s infinite alternate}@keyframes bat{to{transform:scaleX(.25)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+@media(min-width:900px){.hero::before{content:"";position:absolute;inset:0 0 auto;height:150px;z-index:5;pointer-events:none;background:linear-gradient(#1c0c05 0,rgba(28,12,5,.9) 45%,rgba(28,12,5,0))}}
+.tete nav a,.sac span{white-space:nowrap}
+@media(min-width:900px) and (max-width:1180px){.tete{gap:16px}.tete nav{gap:18px}.tete nav a{font-size:17px}.marque .nom{width:130px}}
